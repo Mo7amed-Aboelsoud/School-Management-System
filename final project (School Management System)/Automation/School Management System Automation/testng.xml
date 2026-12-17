@@ -1,0 +1,24 @@
+<suite name="School Management System">
+
+    <listeners>
+        <listener class-name="listeners.TestListeners"/>
+    </listeners>
+
+    <!-- Tests run one after the other, in this order. -->
+    <test name="E2E Scenarios">
+        <classes>
+            <class name="tests.S01_TeacherNoticeReachesStudentTest"/>
+            <class name="tests.S02_TeacherNoteReachesStudentWorkspaceTest"/>
+            <class name="tests.S03_LoginGuardsAndAccessControlTest"/>
+            <class name="tests.S04_OwnerNoticeReachesStudentTest"/>
+            <class name="tests.S05_StudentRecordMatchesAcrossRolesTest"/>
+            <class name="tests.S06_AttendanceListMatchesStudentIdTest"/>
+            <class name="tests.S07_TimeTableTeacherVsStudentTest"/>
+            <class name="tests.S08_TeacherProfileMatchesOwnerListTest"/>
+            <class name="tests.S09_SubjectsMatchNotesDropdownTest"/>
+            <class name="tests.S10_OwnerTotalsMatchListsTest"/>
+            <class name="tests.S11_SyllabusTeacherVsStudentTest"/>
+            <class name="tests.S12_TeacherLeaveAddDeleteTest"/>
+        </classes>
+    </test>
+</suite>
