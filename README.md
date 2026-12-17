@@ -38,6 +38,30 @@ End-to-end testing of a multi-role School Management System (**Admin, Owner, Tea
 | 💻 System Under Test – Source (third-party) | [GitHub](https://github.com/ProjectsAndPrograms/school-management-system) |
 | 🌐 System Under Test – Live Demo | [Open](https://school-management-system.xo.je) |
 
-## 👥 Team
-**Team Leader:** Mohamed Abo-Elsoud  
-**Supervisor:** Eng. Basel Abdelsalam
+ ## 👥 Team
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" colspan="5">
+      <h3>⭐ Mohamed Abo-Elsoud</h3>
+      <b>Team Leader · QA Engineer</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><b>Ahmed Abdelaziz</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Rowaida Ashraf</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Mohamed Ali</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Ahmed Slama</b><br><sub>QA Engineer</sub></td>
+    <td align="center" width="180"><b>Menna Osama</b><br><sub>QA Engineer</sub></td>
+  </tr>
+</table>
+
+<br>
+
+🎓 <b>Supervised by Eng. Basil Abdelsalam</b>
+
+</div>
+
+---
