@@ -21,10 +21,10 @@ End-to-end testing of a multi-role School Management System (**Admin, Owner, Tea
 
 | Phase | What we did |
 | :--- | :--- |
-| **Manual Testing** | Requirements analysis, user stories, test cases and bug reports |
-| **API Testing** | Endpoint testing and data validation against requirements |
-| **Test Automation** | Selenium + TestNG framework using Page Object Model |
-| **Documentation** | Final documentation and presentation |
+| 📝 **Manual Testing** | Requirements analysis, user stories, test cases and bug reports |
+| 🔌 **API Testing** | Endpoint testing and data validation |
+| 🤖 **Automation** | Java, Selenium and TestNG with Page Object Model |
+| 📚 **Documentation** | Final documentation and presentation |
 
 ## 🔗 Project Links
 
